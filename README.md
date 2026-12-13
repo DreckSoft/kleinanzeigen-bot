@@ -1,3 +1,5 @@
+# This is not an active repo. It's just been forked for tests and PRs
+
 # kleinanzeigen-bot
 
 [![Build Status](https://github.com/Second-Hand-Friends/kleinanzeigen-bot/actions/workflows/build.yml/badge.svg)](https://github.com/Second-Hand-Friends/kleinanzeigen-bot/actions/workflows/build.yml)
